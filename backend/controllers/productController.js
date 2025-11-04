@@ -1,4 +1,6 @@
+ HEAD
 //"Add product API and frontend product page"
+
 import db from "../config/db.js";
 
 export const getProducts = async (req, res) => {

@@ -1,4 +1,7 @@
+ HEAD
 //"Add category API and frontend category page"
+
+ 
 import db from "../config/db.js";
 
 export const getCategories = async (req, res) => {

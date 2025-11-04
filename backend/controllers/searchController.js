@@ -1,4 +1,6 @@
+HEAD
 //"Integrate Elasticsearch for product search and pagination"
+
 import db from "../config/db.js";
 import esClient from "../config/elasticsearch.js";
 
