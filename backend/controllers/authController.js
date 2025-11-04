@@ -1,3 +1,4 @@
+//"Add user authentication: signup and signin"
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import db from "../config/db.js";
